@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio | Soujenc</title>
+  <link rel="icon" href="assets/images/website_icon.webp" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+
+<body>
+  <header class="site-header" id="home">
+    <img class="header-dots" src="assets/images/nav-dots.webp" alt="" />
+    <div class="header-inner d-flex align-items-center justify-content-between">
+      <a class="brand" href="index.html" aria-label="Soujenc home">
+        <img src="assets/images/nav-logo.webp" alt="" width="230" height="59" />
+      </a>
+      <button class="menu-toggle" id="menu-open" type="button" aria-label="Open navigation" aria-haspopup="dialog"
+        aria-controls="site-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <dialog class="menu-overlay" id="site-menu" aria-label="Site navigation">
+        <form method="dialog">
+          <button class="menu-close" type="submit" aria-label="Close navigation" autofocus>×</button>
+        </form>
+        <nav class="menu-links" aria-label="Main navigation">
+          <a href="about.html">About Me</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html" aria-current="page">Portfolio</a>
+          <a href="contact.html">Contact Me</a>
+          <a href="commission.html">Commission</a>
+        </nav>
+      </dialog>
+    </div>
+  </header>
+
+  <main>
+    <section class="portfolio-hero" id="portfolio" aria-labelledby="portfolio-title">
+      <img class="portfolio-hero-wheel" src="assets/images/hero-web/portfolio-wheel.webp" alt="" width="1536" height="1536" decoding="async" />
+      <img class="portfolio-hero-backdrop" src="assets/images/hero-web/portfolio-top-background.webp" alt="" width="2048" height="1375" decoding="async" />
+      <h1 class="portfolio-hero-title" id="portfolio-title">
+        <img src="assets/images/hero-web/portfolio.webp" alt="Portfolio" width="2048" height="745" decoding="async" fetchpriority="high" />
+      </h1>
+      <img class="portfolio-hero-divider" src="assets/images/hero-line.png" alt="" width="1297" height="29" />
+      <div class="portfolio-category-selector">
+        <div class="portfolio-disc">
+          <div class="portfolio-disc-stage">
+            <img src="assets/images/hero-web/portfolio-disc-1.webp" alt="" width="1024" height="1024" decoding="async" />
+          </div>
+          <img class="portfolio-disc-cover" src="assets/images/hero-web/portfolio-wheel-small.webp" alt="" width="1024" height="985" decoding="async" />
+          <button class="portfolio-disc-control" type="button" aria-label="Spin disc to the next category" disabled></button>
+        </div>
+        <div class="portfolio-category-bar" role="group" aria-label="Portfolio categories">
+          <button type="button" data-category-step="-1" aria-label="Previous category: Graphic Design" disabled>
+            <span class="portfolio-category-arrow" aria-hidden="true">&#8249;</span>
+            <span class="portfolio-category-neighbor" aria-hidden="true">Graphic Design</span>
+          </button>
+          <p class="portfolio-category-name" role="status">All Categories</p>
+          <button type="button" data-category-step="1" aria-label="Next category: Digital Illustration" disabled>
+            <span class="portfolio-category-neighbor" aria-hidden="true">Digital Illustration</span>
+            <span class="portfolio-category-arrow" aria-hidden="true">&#8250;</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio-gallery" aria-label="Portfolio gallery">
+      <div class="portfolio-gallery-window">
+        <picture>
+          <source media="(max-width: 767.98px)" srcset="assets/images/mobile-portfolio-back.webp" width="1416" height="5844" />
+          <img src="assets/images/portfolio-back.webp" alt="" width="5056" height="7684" loading="lazy" decoding="async" />
+        </picture>
+        <div class="portfolio-gallery-scroll" id="portfolio-gallery-scroll" role="region" aria-label="Gallery grid" tabindex="0">
+          <div class="portfolio-gallery-grid">
+            <img data-artwork-shadow="#bc565f" data-gallery-category="Digital Illustration" data-inspect-date="2024-04-15" data-gallery-column="1" data-gallery-mobile-order="1" src="assets/images/portfolio-grid/illustration/G9rn9DrasAQHI9-.webp" width="848" height="1200" alt="Illustration with a red parasol" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#a13f5c" data-gallery-category="Digital Illustration" data-inspect-date="2026-01-26" data-gallery-column="2" data-gallery-mobile-order="6" src="assets/images/portfolio-grid/illustration/G-PXDEFbQAA8qA0.webp" width="2048" height="1448" alt="Christmas illustration with a gift box" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#d35f90" data-gallery-category="Digital Illustration" data-inspect-date="2026-01-27" data-gallery-column="3" data-gallery-mobile-order="2" src="assets/images/portfolio-grid/illustration/bdaycrop.webp" width="1104" height="1688" alt="Pink birthday illustration with cake" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#633ba5" data-gallery-category="Digital Illustration" data-inspect-date="2024-12-10" data-gallery-column="1" src="assets/images/portfolio-grid/illustration/Untitled180_20261104205312.webp" width="1200" height="1824" alt="Character surrounded by purple butterflies" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#9dc3f1" data-gallery-category="Digital Illustration" data-inspect-date="2025-01-22" data-gallery-column="2" src="assets/images/portfolio-grid/illustration/GdmkeuaWUAAprLv.webp" width="2048" height="1261" alt="Illustration of a shark leaping over a ship" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#e9a67c" data-gallery-category="Digital Illustration" data-inspect-date="2026-09-27" data-gallery-column="3" data-gallery-mobile-order="3" src="assets/images/portfolio-grid/illustration/Untitled88_20260707080822.webp" width="1080" height="1520" alt="Goggled character in warm tones" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#41285c" data-gallery-category="Digital Illustration" data-inspect-date="2024-02-05" data-gallery-column="1" src="assets/images/portfolio-grid/illustration/GptWgCAbEAAj6Dz.webp" width="830" height="1200" alt="Character with a guitar under purple lights" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#c79a7e" data-gallery-category="Digital Illustration" data-inspect-date="2024-07-19" data-gallery-column="2" data-gallery-mobile-order="5" src="assets/images/portfolio-grid/illustration/GjHAHIubEAEuQ8x.webp" width="2048" height="1109" alt="Illustration for the Year of the Snake" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#7c5ceb" data-gallery-category="Digital Illustration" data-inspect-date="2024-12-25" data-gallery-column="3" data-gallery-mobile-order="4" src="assets/images/portfolio-grid/illustration/Untitled75_20260503033818.webp" width="3005" height="4234" alt="Character portrait with a hand-drawn heart" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#2e477a" data-gallery-category="Digital Illustration" data-inspect-date="2025-06-21" data-gallery-column="1" src="assets/images/portfolio-grid/illustration/G4LxSQXWwAAREcZ.webp" width="1197" height="1200" alt="Commission portrait holding a flame" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#fc8cc6" data-gallery-category="Digital Illustration" data-inspect-date="2026-02-24" data-gallery-column="2" src="assets/images/portfolio-grid/illustration/Untitled19_20250318211803.webp" width="3297" height="2280" alt="Illustration of an armored character lunging" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#c6a4ed" data-gallery-category="Digital Illustration" data-inspect-date="2024-12-30" data-inspect-process="countdown-process" data-gallery-column="2" src="assets/images/portfolio-grid/illustration/sketch1708703811714.webp" width="3560" height="2002" alt="Countdown character illustration" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#cb426e" data-gallery-category="Digital Illustration" data-inspect-date="2024-12-01" src="assets/images/portfolio-grid/illustration/HC01Y2MaUAAyZtM.webp" width="2048" height="1463" alt="Static Rebellion illustration" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#c78a9a" data-gallery-category="Digital Illustration" data-inspect-date="2024-04-19" src="assets/images/portfolio-grid/illustration/HCjtvGYasAA1j0K.webp" width="1000" height="1200" alt="Character riding a pale horse" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#d38f33" data-gallery-category="Digital Illustration" data-inspect-date="2025-05-22" src="assets/images/portfolio-grid/illustration/HMevBGAbwAAM09n.webp" width="913" height="1200" alt="Portrait with a gold visor and purple armor" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#c48697" data-gallery-category="Digital Illustration" data-inspect-date="2025-04-13" src="assets/images/portfolio-grid/illustration/horset.webp" width="3306" height="3967" alt="Character and horse illustration" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#8a4740" data-gallery-category="Digital Illustration" data-inspect-date="2024-01-01" src="assets/images/portfolio-grid/illustration/image.webp" width="985" height="862" alt="Grayscale horned character portrait" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#8560b0" data-gallery-category="2D Animation" data-inspect-date="2024-01-27" src="assets/images/portfolio-grid/2d%20animation/AKMD2124_JettChongKaiMing_25WKD03286_Individual_Assignment_CreativeBall.gif" width="1920" height="1080" alt="Creative Ball animation" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#451579" data-gallery-category="2D Animation" data-inspect-date="2026-10-20" data-inspect-process="stairs-process" src="assets/images/portfolio-grid/2d%20animation/diduseetha-ezgif.com-video-to-gif-converter.gif" width="800" height="450" alt="Purple room animation" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#580ebb" data-gallery-category="2D Animation" data-inspect-date="2024-05-24" data-inspect-process="jump-cycle-process" src="assets/images/portfolio-grid/2d%20animation/jump-ezgif.com-video-to-gif-converter.gif" width="800" height="449" alt="Character jump cycle" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#560eb9" data-gallery-category="2D Animation" data-inspect-date="2025-04-07" src="assets/images/portfolio-grid/2d%20animation/run-ezgif.com-video-to-gif-converter.gif" width="800" height="449" alt="Character run cycle" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#4d19a0" data-gallery-category="2D Animation" data-inspect-date="2026-08-13" data-inspect-process="standing-process" src="assets/images/portfolio-grid/2d%20animation/stand.webp" width="936" height="533" alt="Character standing in a purple room" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#5610b7" data-gallery-category="2D Animation" data-inspect-date="2026-10-19" src="assets/images/portfolio-grid/2d%20animation/walk-ezgif.com-video-to-gif-converter%20(1).gif" width="800" height="449" alt="Character walk cycle" loading="lazy" decoding="async" />
+            <video data-artwork-shadow="#654aff" data-gallery-category="2D Animation" data-inspect-project="multiversal" data-inspect-process="multiversal-storyboards" width="1920" height="1080" controls playsinline preload="metadata"
+              src="assets/images/portfolio-grid/2d%20animation/Final.mp4" aria-label="2D animation final project"></video>
+            <img data-artwork-shadow="#dfcacd" data-gallery-category="Character Design" data-inspect-project="outfit" src="assets/images/portfolio-grid/character%20design/299b58ae-e396-4d3e-bdc7-30cf3bee2f6b.webp" width="2560" height="1600" alt="Character outfit turnaround, first variation" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#a29eab" data-gallery-category="Character Design" data-inspect-project="outfit" src="assets/images/portfolio-grid/character%20design/32ccd525-c950-494e-b4df-21b4e4f0ecff.webp" width="2560" height="1600" alt="Character outfit turnaround, second variation" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#a29eab" data-gallery-category="Character Design" data-inspect-project="outfit" src="assets/images/portfolio-grid/character%20design/d7873bb4-5140-4df7-b9ab-865a0a938143.webp" width="2560" height="1600" alt="Character outfit turnaround, third variation" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#946769" data-gallery-category="Character Design" data-inspect-project="kuro" src="assets/images/portfolio-grid/character%20design/JettChongKaiMing_25WKD03286_Concept%20Character%20Design%20(1)(1).webp" width="1629" height="538" alt="Kuro character expression sheet" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#9e6d70" data-gallery-category="Character Design" data-inspect-project="kuro" src="assets/images/portfolio-grid/character%20design/JettChongKaiMing_25WKD03286_Concept%20Character%20Design%20(1).webp" width="1612" height="515" alt="Kuro character expression variations" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#d398aa" data-gallery-category="Character Design" data-inspect-project="kuro" src="assets/images/portfolio-grid/character%20design/JettChongKaiMing_25WKD03286_Concept%20Character%20Design%20(4).webp" width="1440" height="493" alt="Kuro character turnaround" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#e14b56" data-gallery-category="Character Design" data-inspect-project="kuro" data-inspect-process="kuro-design-process" src="assets/images/portfolio-grid/character%20design/JettChongKaiMing_25WKD03286_Concept%20Character%20Design%20(5).webp" width="1920" height="1080" alt="Kuro Ginga character design board" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#9d5171" data-gallery-category="Character Design" data-inspect-date="2025-12-11" src="assets/images/portfolio-grid/character%20design/Reinne.webp" width="1200" height="1824" alt="Reinne character illustration" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#bc6569" data-gallery-category="Character Design" data-inspect-project="sword" data-inspect-process="sword-pose-process" src="assets/images/portfolio-grid/character%20design/Untitled187_20261113215857.webp" width="1824" height="1200" alt="Sword character action pose in color" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#ac616e" data-gallery-category="Character Design" data-inspect-project="sword" src="assets/images/portfolio-grid/character%20design/Untitled187_20261113220258.webp" width="1824" height="1200" alt="Sword and character turnaround" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#7d5f43" data-gallery-category="Graphic Design" data-inspect-date="2025-12-18" src="assets/images/portfolio-grid/graphic%20design/Asset%201%402x.webp" width="1686" height="2384" alt="Peace poster" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#6989cd" data-gallery-category="Graphic Design" data-inspect-date="2025-02-28" src="assets/images/portfolio-grid/graphic%20design/basic_typo_finalfinalfianl-01.webp" width="2476" height="4162" alt="Imagine Plastic typography poster" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#904b40" data-gallery-category="Graphic Design" data-inspect-date="2024-08-25" src="assets/images/portfolio-grid/graphic%20design/CAAssignment2_JettChongKaiMing.webp" width="1920" height="1080" alt="Green and brown moodboard" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#4e73b3" data-gallery-category="Graphic Design" data-inspect-date="2025-12-20" src="assets/images/portfolio-grid/graphic%20design/FAFinalAssignment_JettChongKaiMing.webp" width="1920" height="1080" alt="Blue science fiction moodboard" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#984e1f" data-gallery-category="Graphic Design" data-inspect-project="mars" src="assets/images/portfolio-grid/graphic%20design/JettChongKaiMing%26NicholasOoiZiHong_ProcessBook_MarsColonization101%20(1).webp" width="646" height="913" alt="Mars Colonization process book cover" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#635ee6" data-gallery-category="Graphic Design" data-inspect-project="mars" src="assets/images/portfolio-grid/graphic%20design/JettChongKaiMing%26NicholasOoiZiHong_ProcessBook_MarsColonization101%20(2).webp" width="625" height="982" alt="Mars Colonization process book spread" loading="lazy" decoding="async" />
+            <img data-artwork-shadow="#f3486d" data-gallery-category="Graphic Design" data-inspect-date="2025-02-03" src="assets/images/portfolio-grid/graphic%20design/website_moodboard.webp" width="1587" height="2245" alt="Soujenc website moodboard" loading="lazy" decoding="async" />
+          </div>
+        </div>
+        <input class="portfolio-gallery-scrollbar" type="range" min="0" max="0" value="0" step="any"
+          aria-label="Gallery scroll position" aria-controls="portfolio-gallery-scroll" hidden />
+        <a class="portfolio-gallery-top" href="#home" aria-label="Scroll to top">
+          <img src="assets/images/portfolio-button-up.webp" alt="" width="440" height="440" loading="lazy" decoding="async" />
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="artwork-inspector" aria-label="Artwork inspector">
+    <div class="artwork-inspector-stack"></div>
+  </dialog>
+
+  <template id="artwork-inspector-window">
+    <section class="artwork-inspector-window">
+      <header class="artwork-inspector-header">
+        <h2></h2>
+        <time><span class="artwork-date-long"></span><span class="artwork-date-short"></span></time>
+        <form method="dialog">
+          <button type="submit" aria-label="Close artwork inspector"></button>
+        </form>
+      </header>
+      <div class="artwork-inspector-media"></div>
+    </section>
+  </template>
+
+  <template id="countdown-process">
+    <img src="assets/images/portfolio-grid/illustration/sketch1706341175901.webp" width="3560" height="2002" alt="Countdown character illustration line art" />
+  </template>
+
+  <template id="kuro-design-process">
+    <img src="assets/images/portfolio-grid/character%20design/JettChongKaiMing_25WKD03286_Concept%20Character%20Design%20(2).webp" width="1407" height="792" alt="Kuro Ginga character and pose sketches" />
+    <img src="assets/images/portfolio-grid/character%20design/JettChongKaiMing_25WKD03286_Concept%20Character%20Design%20(3).webp" width="1407" height="792" alt="Kuro Ginga gesture and expression sketches" />
+  </template>
+
+  <template id="sword-pose-process">
+    <img src="assets/images/portfolio-grid/character%20design/Untitled187_20261111112159.webp" width="1824" height="1200" alt="Sword character action pose line art" />
+  </template>
+
+  <template id="jump-cycle-process">
+    <img src="assets/images/portfolio-grid/2d%20animation/JettChongKaiMing_25WKD03286_A3.webp" width="946" height="673" alt="Character jump cycle motion and pose sketches" />
+  </template>
+
+  <template id="stairs-process">
+    <img src="assets/images/portfolio-grid/2d%20animation/stairsgreen01-ezgif.com-remove-background.gif" width="1920" height="1080" alt="Stair sequence rough animation" />
+  </template>
+
+  <template id="standing-process">
+    <img src="assets/images/portfolio-grid/2d%20animation/standgreen-ezgif.com-remove-background.gif" width="1920" height="1080" alt="Standing character animation before the background was added" />
+  </template>
+
+  <template id="multiversal-storyboards">
+    <img src="assets/images/portfolio-grid/2d%20animation/JettChongKaiMing_TungFangZheng_Group7_A4.webp" width="1880" height="338" alt="Multiversal Encounter storyboard, opening sequence" />
+    <img src="assets/images/portfolio-grid/2d%20animation/JettChongKaiMing_TungFangZheng_Group7_A4%20(1).webp" width="1880" height="342" alt="Multiversal Encounter storyboard, sequence one" />
+    <img src="assets/images/portfolio-grid/2d%20animation/JettChongKaiMing_TungFangZheng_Group7_A4%20(2).webp" width="1594" height="370" alt="Multiversal Encounter storyboard, sequence two" />
+    <img src="assets/images/portfolio-grid/2d%20animation/JettChongKaiMing_TungFangZheng_Group7_A4%20(3).webp" width="1300" height="350" alt="Multiversal Encounter storyboard, sequence three" />
+  </template>
+
+  <footer class="site-footer">
+    <div class="footer-columns">
+      <nav aria-label="Footer navigation">
+        <a class="footer-heading" href="index.html#home">Home</a>
+        <ul>
+          <li><a href="index.html#about">About Me</a></li>
+          <li><a href="#portfolio" aria-current="page">Portfolio</a></li>
+          <li><a href="index.html#contact">Contact Me</a></li>
+        </ul>
+      </nav>
+      <section aria-labelledby="footer-thanks">
+        <h2 class="footer-heading" id="footer-thanks">Special Thanks</h2>
+        <ul>
+          <li>Jett Chong Kai Ming</li>
+          <li>Tung Fang Zheng</li>
+          <li>Chu Yee Ren</li>
+        </ul>
+      </section>
+      <nav aria-labelledby="footer-socials">
+        <h2 class="footer-heading" id="footer-socials">My Socials</h2>
+        <ul>
+          <li><a href="https://x.com/soujenc">Twitter</a></li>
+          <li><a href="https://discord.com/users/693764487341277206">Discord</a></li>
+          <li><a href="https://www.behance.net/jettchong">Behance</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-brand">
+      <div>
+        <a class="footer-wordmark" href="index.html#home"><span class="footer-at">@</span>Soujenc</a>
+        <p>A Group Assignment for <span class="footer-school-full">TAR University of Management and Technology</span><span class="footer-school-short">TARUMT</span></p>
+      </div>
+      <img class="footer-logo" src="assets/images/website_icon.webp" alt="" width="854" height="882" loading="lazy" />
+    </div>
+    <small class="footer-copyright">&copy; www.soujenc.com | All rights reserved</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="site-menu.js"></script>
+  <script src="portfolio.js" defer></script>
+</body>
+
+</html>
