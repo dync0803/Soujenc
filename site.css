@@ -3006,7 +3006,7 @@ html:has(.artwork-inspector[open]) {
   background: #d51949;
   font-weight: 700;
   text-align: center;
-  text-decoration: underline;
+  text-decoration: none;
 }
 
 .commission-choice-options input,
@@ -3091,10 +3091,6 @@ html:has(.artwork-inspector[open]) {
   font-weight: 700;
   white-space: nowrap;
   cursor: pointer;
-}
-
-.commission-file-list button:hover {
-  text-decoration: underline;
 }
 
 .commission-file-list button:focus-visible {
@@ -3888,7 +3884,7 @@ html:has(.artwork-inspector[open]) {
   }
 
   .about-portrait-star {
-    right: -59%;
+    right: -83%;
     bottom: -2%;
     filter: none;
   }
