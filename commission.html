@@ -51,7 +51,7 @@
         <img class="commission-title-divider" src="assets/images/hero-line3.webp" alt="" width="1756" height="93" />
       </div>
 
-      <img class="commission-status" data-availability="random" src="assets/images/hero-web/commission-available.webp"
+      <img class="commission-status" data-availability="available" src="assets/images/hero-web/commission-available.webp"
         alt="Current commission availability: Available" width="2048" height="2257" fetchpriority="high"
         decoding="async" />
 
@@ -63,7 +63,12 @@
       </section>
     </section>
 
-    <form class="commission-request" id="commission-request" aria-label="Commission request">
+    <form class="commission-request" id="commission-request" aria-label="Commission request"
+      action="https://formsubmit.co/jettchong@gmail.com" method="post" enctype="multipart/form-data">
+      <input type="hidden" name="_subject" value="New Soujenc commission request" />
+      <input type="hidden" name="_template" value="table" />
+      <input type="hidden" name="_next" id="commission-success-url" disabled />
+      <input type="hidden" name="_url" id="commission-form-url" disabled />
       <section class="commission-window commission-window--contact" aria-labelledby="commission-contact-title">
         <picture class="commission-window-back">
           <source media="(max-width: 767.98px)" srcset="assets/images/mobile-commission-contact-back.webp" width="1320" height="1436" />
@@ -193,6 +198,7 @@
 
       <div class="commission-submit-area">
         <button class="commission-submit" type="submit" disabled>Submit request!</button>
+        <p id="commission-submit-error" role="alert" hidden>Open this page through a web server to submit your request.</p>
       </div>
     </form>
   </main>
