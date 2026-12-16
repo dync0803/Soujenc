@@ -164,38 +164,15 @@ function setupDeadlinePicker() {
 
 setupDeadlinePicker();
 
-const successUrl = document.getElementById("commission-success-url");
-const formUrl = document.getElementById("commission-form-url");
-const isServedPage = location.protocol === "https:" || location.protocol === "http:";
-if (isServedPage) {
-  successUrl.value = new URL("commission-success.html", location.href).href;
-  successUrl.disabled = false;
-  formUrl.value = new URL("commission.html", location.href).href;
-  formUrl.disabled = false;
-}
-
 commissionForm.addEventListener("submit", (event) => {
-  if (!isServedPage) {
-    event.preventDefault();
-    document.getElementById("commission-submit-error").hidden = false;
-    return;
-  }
+  event.preventDefault();
 
   for (const input of commissionForm.querySelectorAll("[required]")) {
     const message = input.value.trim() ? "" : "Please fill in this field.";
     input.setCustomValidity(message);
   }
 
-  const attachmentBytes = Array.from(referenceFiles.files).reduce((sum, file) => sum + file.size, 0);
-  referenceFiles.setCustomValidity(attachmentBytes > 10_000_000 ? "Attachments must total 10 MB or less." : "");
-  if (!commissionForm.reportValidity()) event.preventDefault();
-});
-
-commissionForm.addEventListener("formdata", ({ formData }) => {
-  formData.delete(referenceFiles.name);
-  Array.from(referenceFiles.files).forEach((file, index) => {
-    formData.append(`reference_${index + 1}`, file);
-  });
+  if (commissionForm.reportValidity()) window.location.assign(commissionForm.action);
 });
 
 commissionForm.addEventListener("input", ({ target }) => {
