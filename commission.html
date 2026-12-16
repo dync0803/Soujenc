@@ -64,11 +64,7 @@
     </section>
 
     <form class="commission-request" id="commission-request" aria-label="Commission request"
-      action="https://formsubmit.co/jettchong@gmail.com" method="post" enctype="multipart/form-data">
-      <input type="hidden" name="_subject" value="New Soujenc commission request" />
-      <input type="hidden" name="_template" value="table" />
-      <input type="hidden" name="_next" id="commission-success-url" disabled />
-      <input type="hidden" name="_url" id="commission-form-url" disabled />
+      action="commission-success.html" method="post">
       <section class="commission-window commission-window--contact" aria-labelledby="commission-contact-title">
         <picture class="commission-window-back">
           <source media="(max-width: 767.98px)" srcset="assets/images/mobile-commission-contact-back.webp" width="1320" height="1436" />
@@ -198,7 +194,6 @@
 
       <div class="commission-submit-area">
         <button class="commission-submit" type="submit" disabled>Submit request!</button>
-        <p id="commission-submit-error" role="alert" hidden>Open this page through a web server to submit your request.</p>
       </div>
     </form>
   </main>
