@@ -383,7 +383,6 @@ function openArtworkInspector(item) {
   dateField.querySelector(".artwork-date-long").textContent = inspectDateFormat.format(workDate);
   dateField.querySelector(".artwork-date-short").textContent = inspectShortDateFormat.format(workDate);
   const media = item.cloneNode(true);
-  if (media instanceof HTMLImageElement) media.loading = "eager";
   if (media instanceof HTMLVideoElement) media.controls = true;
   artwork.querySelector(".artwork-inspector-media").append(media);
   const windows = [artwork];
